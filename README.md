@@ -4,6 +4,10 @@ BioPreserve ML is a machine learning supported decision system for screening ant
 
 The project combines biological rule filtering, a Random Forest classifier, pathogen compatibility checks, and food matrix constraints in a single pipeline. It also includes a FastAPI backend and a React/Vite frontend for running peptide screening from a web interface.
 
+## Live Demo
+
+https://bio-preserve-ml-1.onrender.com/
+
 ## Features
 
 - Peptide feature extraction from amino acid sequences
@@ -144,4 +148,3 @@ The project includes a `Dockerfile` and `render.yaml` for deployment on Render.
 Istanbul Sabahattin Zaim University  
 Engineering and Natural Sciences Faculty  
 Design Project, 2026
-
