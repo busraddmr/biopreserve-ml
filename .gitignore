@@ -2,6 +2,20 @@
 frontend/node_modules/
 frontend/dist/
 outputs/uploads/
+outputs/
 __pycache__/
 *.pyc
 .claude/
+
+# Generated reports and helper scripts
+BioPreserve_Final.docx
+BioPreserve_Final.pdf
+generate_*.py
+
+# Large/generated datasets
+data/amp_master_dataset.csv
+data/raw/general_amps.csv
+data/raw/Antibacterial_amps.csv
+
+# AI-generated report images; keep chart/table PNGs in gorseller/
+gorseller/ChatGPT Image *.png
